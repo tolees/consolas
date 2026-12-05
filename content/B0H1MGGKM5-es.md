@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Wanderstop - PlayStation 5'
-date: 2026-12-02 21:08:28
+date: 2026-12-04 19:38:39
 image: 'https://m.media-amazon.com/images/I/512npobsq+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H1MGGKM5-es Wanderstop - PlayStation 5'
 sku: 'B0H1MGGKM5-es'
 tags: [ 'playstation','🇪🇸', ]
-actualPrice: 28.9 EUR
+actualPrice: 28.99 EUR
 currency: EUR
-price: 28.9
+price: 28.99
 comparePrice: 39.99 EUR
 prodname: 'Wanderstop - PlayStation 5'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1MGGKM5/?tag=tolees-21'
-descuento: '27.73'
-average: '28.9'
+descuento: '27.51'
+average: '28.93'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

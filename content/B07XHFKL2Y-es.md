@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- manette
 - compacte
+- manette
 - officielle, nacon, ps4
 
 [🛒 Visítala!!!]({{< param buyurl >}})

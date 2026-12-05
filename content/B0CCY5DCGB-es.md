@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Simba- Peluche de Mario de Fuego de 30cm- Super Mario Material Suave y Agradable Licencia Oficial Nintendo Auténtico Apto para Todas Las Edades 109231535'
-date: 2026-10-26 18:03:49
+date: 2026-12-05 08:50:58
 image: 'https://m.media-amazon.com/images/I/31Mqqm2YkdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CCY5DCGB/?tag=tolees-21'
 descuento: '44.29'
-average: '11.1633333333333'
+average: '10.872499999999974'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

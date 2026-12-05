@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Star Wars Outlaws PS5'
-date: 2026-12-01 21:00:52
+date: 2026-12-05 09:34:44
 image: 'https://m.media-amazon.com/images/I/41po0Ncy8JL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HK4ZBLGZ/?tag=tolees-21'
 descuento: '50.02'
-average: '16.323333333333334'
+average: '15.990000000000002'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

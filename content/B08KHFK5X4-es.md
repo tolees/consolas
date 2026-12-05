@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fácil de usar.
 - Material resistente.
 - Talla única.
+- Fácil de usar.
 - Controlador Nintendo Joy-Con (R) Rojo Neón.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

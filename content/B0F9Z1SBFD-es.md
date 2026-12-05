@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - DISEÑA NUEVOS ESTILOS: Personaliza tus conjuntos, peinados y maquillaje
-- MODO MULTIJUGADOR: Juega en solitario o con hasta cuatro amigos
 - ESTILO ÚNICO: Adéntrate en el característico mundo 3D de Bratz
 - TOUR DE LA MODA: Viaja a seis ciudades de la moda, entre ellas Londres, Milán y Tokio
 - DESFILA POR LA PASARELA: Compite en juegos de desfiles de moda, baile y ejercicio
+- MODO MULTIJUGADOR: Juega en solitario o con hasta cuatro amigos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F9Z1SBFD{{</world>}}

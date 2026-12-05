@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'GXTrust Rayne II Cascos Gaming Inalámbricos PC PS5 Mobile Switch Negro | Bluetooth/Receptor USB-C Batería de 60 Horas Diseño Ligero Auriculares 2.4 GHz Over-Ear Micrófono Cardioide Plegable'
-date: 2026-12-01 06:33:41
+date: 2026-12-05 14:01:43
 image: 'https://m.media-amazon.com/images/I/41JF5EzYEbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

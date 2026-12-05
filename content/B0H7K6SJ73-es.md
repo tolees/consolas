@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EA SPORTS FC™ 27 - Edición Estándar| Xbox Series X| Disco fisico | Videojuegos | Castellano'
-date: 2026-11-23 04:03:38
+date: 2026-12-05 15:28:11
 image: 'https://m.media-amazon.com/images/I/51c6Qq5GpcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H7K6SJ73-es EA SPORTS FC™ 27 - Edición Estándar| Xbox Series X| Disco...'
 sku: 'B0H7K6SJ73-es'
 tags: [ 'xbox','🇪🇸', ]
-actualPrice: 39.59 EUR
+actualPrice: 39.5 EUR
 currency: EUR
-price: 39.59
+price: 39.5
 comparePrice: 79.99 EUR
 prodname: 'EA SPORTS FC™ 27 - Edición Estándar| Xbox Series X| Disco fisico | Videojuegos | Castellano'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H7K6SJ73/?tag=tolees-21'
-descuento: '50.51'
-average: '49.693333333333342'
+descuento: '50.62'
+average: '47.145'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

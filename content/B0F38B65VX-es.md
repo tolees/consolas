@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Hundred Days – Wine Making Simulator - Nintendo Switch'
-date: 2026-12-03 09:34:29
+date: 2026-12-05 08:43:26
 image: 'https://m.media-amazon.com/images/I/41b6rRVhQrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F38B65VX/?tag=tolees-21'
 descuento: '50.01'
-average: '15.992000000000019'
+average: '17.134285714285728'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

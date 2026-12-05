@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EA SPORTS FC™ 27 - Edición Estándar - Nintendo Switch|Cartucho físico | Videojuegos | Castellano'
-date: 2026-12-03 15:26:20
+date: 2026-12-04 20:00:32
 image: 'https://m.media-amazon.com/images/I/51YukCMPtmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H7K5Y8TS/?tag=tolees-21'
 descuento: '46.05'
-average: '45.35545454545462'
+average: '44.84500000000007'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

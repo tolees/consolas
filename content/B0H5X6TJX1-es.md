@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Solarpunk - PS5'
-date: 2026-11-25 15:16:54
+date: 2026-12-04 18:06:03
 image: 'https://m.media-amazon.com/images/I/41myMcMMLuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H5X6TJX1/?tag=tolees-21'
 descuento: '27.51'
-average: '29.229999999999997'
+average: '29.181999999999995'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

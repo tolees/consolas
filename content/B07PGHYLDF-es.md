@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 5 3 metros
-- A partir de 6 años
-- Carrera GO!!!
-- Circuito de carreras lleno de acción Nintendo Mario Kart 8- Mach 8 con dos slot cars
 - Con elementos decorativos Mario Kart
+- Carrera GO!!!
+- A partir de 6 años
+- Circuito de carreras lleno de acción Nintendo Mario Kart 8- Mach 8 con dos slot cars
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07PGHYLDF{{</world>}}

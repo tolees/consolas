@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Syberia Remastered - Limited Edition - PS5'
-date: 2026-12-03 10:36:06
+date: 2026-12-04 13:34:50
 image: 'https://m.media-amazon.com/images/I/51Ck7XU9m1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9PSVSDY/?tag=tolees-21'
 descuento: '37.61'
-average: '24.432500000000122'
+average: '24.472307692307805'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

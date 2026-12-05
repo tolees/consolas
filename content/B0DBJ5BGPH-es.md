@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ocho zonas de iluminación RGB con cuatro modos preestablecidos
-- Licencia oficial de Nintendo
 - Personaliza tu juego con los botones traseros con doble programación
-- Conexión inalámbrica de 9 metros para que juegues cómodamente en el sofá
+- Licencia oficial de Nintendo
 - Batería de 2100 mAh recargable integrada con hasta 40 horas de autonomía con una sola carga
+- Conexión inalámbrica de 9 metros para que juegues cómodamente en el sofá
+- Ocho zonas de iluminación RGB con cuatro modos preestablecidos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DBJ5BGPH{{</world>}}
