@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Corsair HS55 SURROUND Auriculares con Cable para Juegos - Blanco | Ligeros Sonido Envolvente Dolby 7.1 Compatible con iCUE - PC Mac PS5 PS4 Xbox Nintendo Switch Móvil'
-date: 2026-12-09 12:40:01
+date: 2026-12-10 14:41:28
 image: 'https://m.media-amazon.com/images/I/31BRUH7ZZRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09YHQRDNR/?tag=tolees-21'
 descuento: '42.04'
-average: '51.600806451612876'
+average: '51.237968749999979'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

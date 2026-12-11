@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Stupid Never Dies - PS5'
-date: 2026-12-09 22:09:44
+date: 2026-12-11 11:04:25
 image: 'https://m.media-amazon.com/images/I/51O245W3YZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HDVPRSDY/?tag=tolees-21'
 descuento: '34.39'
-average: '42.065333333333335'
+average: '41.48625'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

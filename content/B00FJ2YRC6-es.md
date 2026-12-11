@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Compatible con: Nintendo DSi NDSi
-- El paquete incluye: 1 x estuche rígido
-- Segura, fácil de instalar y quitar
 - *Completa protección contra arañazos y suciedad
+- Segura, fácil de instalar y quitar
+- El paquete incluye: 1 x estuche rígido
 - Plástico duro de poli carbonato
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

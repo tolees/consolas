@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - DESFILA POR LA PASARELA: Compite en juegos de desfiles de moda, baile y ejercicio
-- DISEÑA NUEVOS ESTILOS: Personaliza tus conjuntos, peinados y maquillaje
 - MODO MULTIJUGADOR: Juega en solitario o con hasta cuatro amigos
+- DISEÑA NUEVOS ESTILOS: Personaliza tus conjuntos, peinados y maquillaje
 - ESTILO ÚNICO: Adéntrate en el característico mundo 3D de Bratz
 - TOUR DE LA MODA: Viaja a seis ciudades de la moda, entre ellas Londres, Milán y Tokio
 

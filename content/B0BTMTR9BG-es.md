@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La clásica combinación de colores de Super Mario añade una energía alegre y divertida a cualquier sesión de juego.
-- Cruceta con forma de + y ocho direcciones
-- Diseño de botones ABXY Nintendo (más grande que el Joy-Con)
 - LED de estado de conexión
+- Botones de sistema Switch (+, -, Home, Capture)
+- La clásica combinación de colores de Super Mario añade una energía alegre y divertida a cualquier sesión de juego.
 - Ergonomía cómoda para manos de todos los tamaños
 - Mando con cable con diseño de botones intuitivo
-- Botones disparadores frontales izquierdo/derecho y gatillos (L/R/ZL/ZR)
-- Botones de sistema Switch (+, -, Home, Capture)
 - Incluye cable micro-USB a USB-A de 2,4 m (8 pies)
+- Cruceta con forma de + y ocho direcciones
+- Botones disparadores frontales izquierdo/derecho y gatillos (L/R/ZL/ZR)
 - Dos controles analógicos con precisión optimizada
+- Diseño de botones ABXY Nintendo (más grande que el Joy-Con)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BTMTR9BG{{</world>}}
