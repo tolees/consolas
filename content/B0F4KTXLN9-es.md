@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'No Sleep For Kaname Date - From AI: THE SOMNIUM FILES Aiba Edition Nintendo Switch'
-date: 2026-12-02 21:34:30
+date: 2026-12-18 13:14:10
 image: 'https://m.media-amazon.com/images/I/51geGkNIqBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F4KTXLN9/?tag=tolees-21'
 descuento: '40.01'
-average: '29.782499999999974'
+average: '29.82399999999998'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

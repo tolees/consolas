@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SANDISK Tarjeta microSD 128 GB lectura hasta 100 MB/s Super Mario | Licencia oficial de Nintendo para Nintendo Switch Escritura hasta 90 MB/s UHS-I U3 C10'
-date: 2026-12-16 06:50:55
+date: 2026-12-18 13:15:09
 image: 'https://m.media-amazon.com/images/I/41wuFwHgE9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07KXQX3S3/?tag=tolees-21'
 descuento: '18.61'
-average: '23.878539156625873'
+average: '23.911906906906278'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

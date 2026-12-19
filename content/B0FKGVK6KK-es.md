@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Xbox Mando inalámbrico Ice Breaker Special Edition Series X|S One PC y dispositivos habilitados para la nube'
-date: 2026-12-17 15:39:23
+date: 2026-12-18 20:16:46
 image: 'https://m.media-amazon.com/images/I/41XQnqvsnWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FKGVK6KK/?tag=tolees-21'
 descuento: '30.00'
-average: '61.598461538461528'
+average: '61.197857142857131'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

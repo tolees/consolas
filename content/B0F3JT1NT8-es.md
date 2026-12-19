@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nintendo Switch 2 Carrying Case + protector pantalla'
-date: 2026-11-30 16:05:01
+date: 2026-12-18 08:32:15
 image: 'https://m.media-amazon.com/images/I/31B3kF+IfzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F3JT1NT8/?tag=tolees-21'
 descuento: '23.43'
-average: '16.381176470588326'
+average: '16.751578947368504'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

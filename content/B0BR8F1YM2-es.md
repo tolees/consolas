@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Mecánicas variadas.
 - Dificultad progresiva.
-- Exploración de puzzles.
 - Desafío intelectual.
 - Historia de intriga.
+- Exploración de puzzles.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BR8F1YM2{{</world>}}

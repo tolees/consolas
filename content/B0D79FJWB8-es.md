@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Garantía limitada de dos años: visita PowerA.com/Support
 - Mando de Nintendo Switch con una batería interna recargable: hasta 20 horas por carga*
 - Luces led para indicar la asignación de botones, el número del jugador y el nivel bajo de batería
-- Cable de carga USB-C de 1,8 m incluido
-- Carcasa ergonómica compacta con botones y controles de tamaño estándar
-- Mando inalámbrico para videojuegos con licencia oficial para Nintendo Switch, Nintendo Switch (modelo OLED) y Nintendo Switch Lite
-- Incluye mandos de movimiento* y botones de juego avanzado asignables
 - Mando inalámbrico con tecnología Bluetooth 5.0
+- Incluye mandos de movimiento* y botones de juego avanzado asignables
+- Mando inalámbrico para videojuegos con licencia oficial para Nintendo Switch, Nintendo Switch (modelo OLED) y Nintendo Switch Lite
+- Garantía limitada de dos años: visita PowerA.com/Support
+- Carcasa ergonómica compacta con botones y controles de tamaño estándar
+- Cable de carga USB-C de 1,8 m incluido
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D79FJWB8{{</world>}}

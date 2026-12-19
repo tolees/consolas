@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - A partir de 6 años
-- 4 9 metros
-- Circuito con curvas Mario Kart con dos slot cars
 - Carrera GO!!!
+- Circuito con curvas Mario Kart con dos slot cars
 - Con elementos decorativos Mario Kart
+- 4 9 metros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07PP9BPVN{{</world>}}

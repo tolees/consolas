@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sandisk Micro SD Express Card for Nintendo Switch 2'
-date: 2026-12-16 22:40:49
+date: 2026-12-18 18:01:38
 image: 'https://m.media-amazon.com/images/I/41IXa5r7TFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F3P3X5P2/?tag=tolees-21'
 descuento: '16.76'
-average: '49.195200000000057'
+average: '49.222307692307751'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Licencia oficial de Microsoft
-- Compatible con el controlador inalámbrico Xbox Series X/S, Xbox Elite Series 1 y Xbox One
 - Método de carga sencillo: simplemente coloca el controlador en la base
 - Incluye una batería y dos tapas
+- Compatible con el controlador inalámbrico Xbox Series X/S, Xbox Elite Series 1 y Xbox One
 - Duración de la batería: hasta 20 horas
+- Licencia oficial de Microsoft
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08K4NHVPG{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Two Point Hospital: Full Health Collection - PS5'
-date: 2026-12-17 07:33:21
+date: 2026-12-18 11:48:12
 image: 'https://m.media-amazon.com/images/I/51-WHn0Oi1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HC35PVTR/?tag=tolees-21'
 descuento: '48.54'
-average: '27.031428571428567'
+average: '26.224999999999994'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Star Wars Galactic Racer PS5'
-date: 2026-12-14 11:34:34
+date: 2026-12-18 09:50:35
 image: 'https://m.media-amazon.com/images/I/41U8464K6FL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GZ45D83C/?tag=tolees-21'
 descuento: '41.82'
-average: '47.359285714285718'
+average: '46.528666666666666'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

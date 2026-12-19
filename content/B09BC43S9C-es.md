@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - La solapa protectora de pantalla acolchada integrada incluye almacenamiento de juegos para 5 tarjetas de juego
 - Moldeado interior con forro de felpa y rejilla de almacenamiento con cremallera
-- Carcasa exterior sólida con asa de goma y cremalleras resistentes
 - Con licencia oficial de Nintendo
+- Carcasa exterior sólida con asa de goma y cremalleras resistentes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09BC43S9C{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'MOUSE: P.I. For Hire - PS5'
-date: 2026-12-17 09:23:16
+date: 2026-12-18 16:13:29
 image: 'https://m.media-amazon.com/images/I/41Cdw4VCDIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTR8256K/?tag=tolees-21'
 descuento: '50.64'
-average: '26.254999999999978'
+average: '26.012162162162142'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

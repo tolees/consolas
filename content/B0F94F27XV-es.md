@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fanatec Sim Racing CSL Elite Pedals V2 – Juego de 3 Pedales Sim Racing Embrague Freno Acelerador Sistema de Freno con Célula de Carga de Doble Etapa Sensores de Efecto Hall – PC PS5 PS4'
-date: 2026-12-15 14:54:21
+date: 2026-12-18 11:02:45
 image: 'https://m.media-amazon.com/images/I/31zLfhMxFHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
