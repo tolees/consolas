@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Assassin s Creed Black Flag Re-Synced Standard Edition Xbox X'
-date: 2026-12-21 15:25:43
+date: 2026-12-25 17:54:00
 image: 'https://m.media-amazon.com/images/I/51shTR09MbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GXKXMN3X/?tag=tolees-21'
 descuento: '33.49'
-average: '46.566666666666663'
+average: '44.9'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

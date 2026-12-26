@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- ¡Montones de juegos de palabras!
-- 100 personajes con los que puedes tener citas
 - Voces completas para cada personaje
-- Al menos 3 finales por cada candidato romántico
+- 100 personajes con los que puedes tener citas
 - Narrativas ramificadas
+- Al menos 3 finales por cada candidato romántico
+- ¡Montones de juegos de palabras!
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F48XZFZ8{{</world>}}

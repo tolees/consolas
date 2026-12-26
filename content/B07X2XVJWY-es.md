@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ear cups with comfortable cushions
-- 40mm speakers for powerful bass and a clear sound
-- Inline remote control with access to Mic Mute and Volume level
 - Adjustable microphone
+- 40mm speakers for powerful bass and a clear sound
+- Ear cups with comfortable cushions
+- Inline remote control with access to Mic Mute and Volume level
 - Cable length: ca. 220cm
 
 [🛒 Visítala!!!]({{< param buyurl >}})

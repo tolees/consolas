@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Turtle Beach Afterglow Wave Mando RGB con cable para Xbox & PC | Blanco XBOX Series X|S XBOX One ilumin. RGB person 2 botones asignables gatillos sensibles Hall-Effect control de audio'
-date: 2026-12-23 16:25:45
+date: 2026-12-25 12:58:24
 image: 'https://m.media-amazon.com/images/I/412TKGBWShL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F1QNFXVN/?tag=tolees-21'
 descuento: '22.23'
-average: '37.2175'
+average: '36.772'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

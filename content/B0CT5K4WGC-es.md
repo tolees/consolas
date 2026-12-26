@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Dos botones asignables de juego avanzado
-- Mando inalámbrico para videojuegos con licencia oficial para Nintendo Switch y Nintendo Switch Lite + Nintendo Switch (OLED model)
-- Ergonomía superior para jugar cómodamente durante horas
-- Diseño intuitivo de los botones de Nintendo
-- Incluye cable de alimentación USB-C de 10 pies (3 m)
-- Anillos antifricción integrados para un control suave del mando del pulgar
 - Batería recargable de iones de litio: hasta 30 horas por carga*
-- Mando inalámbrico con tecnología Bluetooth 5.0
+- Diseño intuitivo de los botones de Nintendo
 - Indicador led de aviso de batería baja
+- Ergonomía superior para jugar cómodamente durante horas
+- Mando inalámbrico para videojuegos con licencia oficial para Nintendo Switch y Nintendo Switch Lite + Nintendo Switch (OLED model)
+- Mando inalámbrico con tecnología Bluetooth 5.0
+- Incluye cable de alimentación USB-C de 10 pies (3 m)
+- Dos botones asignables de juego avanzado
+- Anillos antifricción integrados para un control suave del mando del pulgar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CT5K4WGC{{</world>}}

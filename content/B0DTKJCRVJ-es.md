@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Acción basada en turnos
-- Cambia entre los modos clásico y remasterizado
-- Entorno visual remasterizado
-- Gráficos actualizados en todas las escenas de vídeo
 - Modos de velocidad de combate
+- Entorno visual remasterizado
+- Cambia entre los modos clásico y remasterizado
+- Gráficos actualizados en todas las escenas de vídeo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DTKJCRVJ{{</world>}}

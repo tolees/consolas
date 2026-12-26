@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Compatible con los mandos Joy-Con de las consolas NINTENDO Switch, NINTENDO Switch MODELO OLED y NINTENDO Switch Lite
 - Material ultrarresistente
-- Compartimento interior para los juegos
 - Funda de trasporte rigida para Nintendo Switch
+- Compartimento interior para los juegos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHH5CV8H{{</world>}}

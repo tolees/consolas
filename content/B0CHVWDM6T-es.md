@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - JUEGOS CLÁSICOS, NUEVAS REGLAS: ¡Que no toque el suelo!, ¡A la caza de Charlatán!, Xilófono Mágico y ¡El suelo es lava! ahora mejorados
-- MÁS DIVERSIÓN CON MÁS FAMILIA: Juega con Muffin y el tío Stripe, y recibe misiones de la tía Trixie, el abuelo y Nana
 - IDEAL PARA TODAS LAS EDADES: Acciones más sencillas para manos pequeñitas al interactuar, viajar entre ubicaciones y jugar en cooperativo
+- MÁS DIVERSIÓN CON MÁS FAMILIA: Juega con Muffin y el tío Stripe, y recibe misiones de la tía Trixie, el abuelo y Nana
 - CONSIGUE NUEVOS DISFRACES: Turbante de señora elegante, gorro burbuja o gafas coloridas. ¡Deja volar tu imaginación
 - CONSIGUE RECOMPENSAS EXPLORANDO EN MISIONES: Gana disfraces, juguetes y trofeos durante tus aventuras
 

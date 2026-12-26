@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Historia de intriga.
+- Exploración de puzzles.
 - Dificultad progresiva.
 - Mecánicas variadas.
-- Exploración de puzzles.
 - Desafío intelectual.
+- Historia de intriga.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BR8F1YM2{{</world>}}
