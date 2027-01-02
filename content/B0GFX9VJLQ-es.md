@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Playstation Mando inalámbrico DualSense®: Colección Hyperpop - Techno Red'
-date: 2026-11-17 13:31:56
+date: 2027-01-01 13:04:36
 image: 'https://m.media-amazon.com/images/I/31dG96XdXgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GFX9VJLQ/?tag=tolees-21'
 descuento: '23.64'
-average: '69.782857142857139'
+average: '69.358260869565214'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

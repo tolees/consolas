@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PlayStation 5-Ghost of Yotei Complete Edition'
-date: 2026-12-30 23:49:06
+date: 2027-01-01 12:25:41
 image: 'https://m.media-amazon.com/images/I/514IC+484qL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0HJ2GXC7S-es PlayStation 5-Ghost of Yotei Complete Edition'
 sku: 'B0HJ2GXC7S-es'
 tags: [ 'playstation','🇪🇸', ]
-actualPrice: 52.9 EUR
+actualPrice: 50.99 EUR
 currency: EUR
-price: 52.9
+price: 50.99
 comparePrice: 79.99 EUR
 prodname: 'PlayStation 5-Ghost of Yotei Complete Edition'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HJ2GXC7S/?tag=tolees-21'
-descuento: '33.87'
-average: '57.392857142857139'
+descuento: '36.25'
+average: '56.592499999999994'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
